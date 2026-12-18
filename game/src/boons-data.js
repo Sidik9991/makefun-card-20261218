@@ -1,0 +1,28 @@
+// boons-data.js — 24 relic boons drafted between duels; each bends the inherit rule differently.
+export const BOONS = [
+  { id:'rust-tax',    name:'Rust Tax',        icon:'⚓', text:'Cards the rival inherits from you lose 2 power in their hand.' },
+  { id:'gilded-echo', name:'Gilded Echo',     icon:'✦', text:'Cards you inherit from the rival gain +2 power.' },
+  { id:'extra-air',   name:'Extra Air Tank',  icon:'◎', text:'+1 air every round: play bigger combos.' },
+  { id:'thick-hull',  name:'Thick Hull',      icon:'⬢', text:'+8 max hull, mend 8 now.' },
+  { id:'salvage-net', name:'Salvage Net',     icon:'⌗', text:'+2 salvage whenever you win a trick.' },
+  { id:'counter-chart',name:'Counter Chart',  icon:'➤', text:'Counter bonus is +5 instead of +3.' },
+  { id:'pair-rig',    name:'Pair Rigging',    icon:'⛓', text:'Pairs gain +4 extra power.' },
+  { id:'run-rig',     name:'Run Rigging',     icon:'≋', text:'Runs gain +5 extra power.' },
+  { id:'flush-rig',   name:'Flush Rigging',   icon:'♒', text:'Flushes gain +5 extra power.' },
+  { id:'cheap-air',   name:'Cheap Air',       icon:'○', text:'Your first card each round costs 1 less air.' },
+  { id:'deep-pockets',name:'Deep Pockets',    icon:'▣', text:'Draw to 6 cards instead of 5.' },
+  { id:'barnacle',    name:'Barnacle Armour', icon:'◍', text:'Take 1 less damage from every lost trick.' },
+  { id:'harpoon',     name:'Harpoon Winch',   icon:'†', text:'Winning tricks deal +2 hull damage.' },
+  { id:'glass-eye',   name:'Glass Eye',       icon:'◉', text:'Rival intent also reveals their whole plan text.' },
+  { id:'second-wind', name:'Second Wind',     icon:'↺', text:'Once per duel, survive a killing blow at 1 hull.' },
+  { id:'tide-clock',  name:'Tide Clock',      icon:'◐', text:'Every 3rd round, gain +2 air.' },
+  { id:'pearl-heart', name:'Pearl Heart',     icon:'●', text:'Mend 1 hull at the start of each round.' },
+  { id:'snag-hook',   name:'Snag Hook',       icon:'⌒', text:'Winning by 5+ also snags a rival card.' },
+  { id:'greedy-hands',name:'Greedy Hands',    icon:'✋', text:'Inherited cards you play cost 0 air.' },
+  { id:'ballast-heart',name:'Ballast Heart',  icon:'▼', text:'BALLAST cards block 6 instead of 3.' },
+  { id:'siphon-pump', name:'Siphon Pump',     icon:'⇪', text:'SIPHON mends 4 instead of 2.' },
+  { id:'mirror-keel', name:'Mirror Keel',     icon:'◇', text:'Ties count as your win.' },
+  { id:'storm-lantern',name:'Storm Lantern',  icon:'☀', text:'SURGE grants +5 instead of +3.' },
+  { id:'wreck-map',   name:'Wreck Map',       icon:'✕', text:'Start each duel with +6 salvage and the first trick is yours to lose.' },
+];
+export const boonById = (id) => BOONS.find((b) => b.id === id);
