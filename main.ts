@@ -1,12 +1,14 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// INHERIT THE DEEP — entrypoint Node 22 (standard library saja) untuk entry best-game-01 ini.
+// Gamenya sendiri hidup di folder game/ di samping file ini: file statis polos yang dimuat browser
+// desktop secara offline, tanpa library eksternal dan tanpa request jaringan. Program ini menyalin
+// game/ dan screenshots/ ke /output lalu menulis /output/dossier.json, ringkasan yang dibaca juri,
+// memakai library make.fun yang ter-vendor.
+//
+// Gamenya duel kartu salvage di laut dalam: dek 96 kartu, enam kapten rival yang harus ditaklukkan,
+// kampanye menuruni lima lapisan kedalaman, dan 24 relic yang memberi boon sepanjang perjalanan.
+// Twist-nya ada di cara kartu berpindah tangan — kartu yang kamu mainkan tidak dibuang, melainkan
+// dibagikan terbuka ke tangan rival berikutnya, jadi setiap jurusmu sekaligus memberi lawan amunisi
+// yang bisa ia balikkan ke arahmu. Menang berarti membaca apa yang sedang kamu wariskan.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
